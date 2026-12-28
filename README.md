@@ -33,4 +33,4 @@ Data Analyst | Junior Data Analyst | Business Intelligence | MIS Reporting
 
 Connect With Me
 
-* LinkedIn: [Add your LinkedIn profile URL here]
+* LinkedIn: linkedin.com/in/pranav-kargutkar
